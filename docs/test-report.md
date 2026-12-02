@@ -10,7 +10,7 @@
 |---|---|
 | `npm run lint` | exit 0 |
 | `npm run typecheck` | exit 0 |
-| `npm run test` (unit + contract) | 8 files, **71 passed** |
+| `npm run test` (unit + contract) | 8 files, **72 passed** |
 | `npm run test:integration` (реальная временная DuckDB) | 2 files, **19 passed** |
 | `npm run test:e2e` (реальный CLI в подпроцессах, офлайн) | 1 file, **3 passed** |
 | `npm run build` | exit 0 (`dist/`) |

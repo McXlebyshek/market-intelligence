@@ -16,7 +16,7 @@
 | Что | Статус |
 |---|---|
 | Offline-демо на синтетических данных (все 4 режима + backtest) | **работает**, покрыто e2e-тестом |
-| Unit / contract / integration / e2e тесты | 93 теста, все проходят (см. [docs/test-report.md](docs/test-report.md)) |
+| Unit / contract / integration / e2e тесты | 94 теста, все проходят (см. [docs/test-report.md](docs/test-report.md)) |
 | Адаптеры Alpaca / SEC EDGAR / FRED / EIA / Nasdaq Trader | реализованы и проверены на **фикстурах ответов**; **живые запросы не проверялись** (нет ключей) — см. [docs/provider-audit.md](docs/provider-audit.md) |
 | Честный backtest без survivorship bias | **нет**: нужен платный PIT-набор с делистингами; сейчас — ограниченный retrospective с предупреждением |
 

@@ -195,3 +195,14 @@ describe('bulk zip reader', () => {
     expect(() => [...readZipEntries(p)]).toThrow(/Not a zip/);
   });
 });
+
+describe('network kill switch', () => {
+  it('MI_FORBID_NETWORK=1 blocks the real fetch', async () => {
+    const prev = process.env.MI_FORBID_NETWORK;
+    process.env.MI_FORBID_NETWORK = '1';
+    const c = new HttpClient({ timeoutMs: 1000, maxRetries: 0, maxBytes: 1e6, requestsPerSecond: {} });
+    await expect(c.getJson('https://data.sec.gov/x')).rejects.toThrow(/Network disabled/);
+    if (prev === undefined) delete process.env.MI_FORBID_NETWORK;
+    else process.env.MI_FORBID_NETWORK = prev;
+  });
+});

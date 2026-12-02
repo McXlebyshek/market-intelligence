@@ -80,7 +80,8 @@ export class HttpClient {
   }
 
   async getBytes(url: string, headers: Record<string, string> = {}): Promise<Buffer> {
-    if (process.env.MI_FORBID_NETWORK === '1') throw new HttpError('Network disabled (MI_FORBID_NETWORK=1)', null, redact(url), false);
+    // Guard real network only; injected fetch implementations (contract tests) are offline by construction.
+    if (process.env.MI_FORBID_NETWORK === '1' && !this.opts.fetchImpl) throw new HttpError('Network disabled (MI_FORBID_NETWORK=1)', null, redact(url), false);
     const u = new URL(url);
     if (u.protocol !== 'https:' && u.protocol !== 'wss:') throw new HttpError(`Only https allowed: ${u.protocol}`, null, url, false);
     if (FORBIDDEN_HOSTS.includes(u.hostname) || !ALLOWED_HOSTS.has(u.hostname))
