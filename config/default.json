@@ -1,0 +1,109 @@
+{
+  "_comment": "Starting hypotheses, not optimal rules. Override locally in user/config.json (gitignored).",
+  "data_dir": "data",
+  "reports_dir": "reports",
+  "user_dir": "user",
+  "mode": "offline",
+  "providers": {
+    "market": "fixture",
+    "fundamentals": "fixture",
+    "macro": "fixture",
+    "universe": "fixture",
+    "alpaca_feed": "iex",
+    "sec_requests_per_second": 4,
+    "http_timeout_ms": 30000,
+    "max_retries": 4,
+    "max_download_bytes": 3000000000
+  },
+  "benchmarks": {
+    "market": "SPY",
+    "nasdaq": "QQQ",
+    "small_cap": "IWM",
+    "equal_weight": "RSP",
+    "sector_etfs": {
+      "Technology": "XLK",
+      "Energy": "XLE",
+      "Financials": "XLF",
+      "Health Care": "XLV",
+      "Industrials": "XLI",
+      "Consumer": "XLY",
+      "Utilities": "XLU",
+      "Materials": "XLB",
+      "Real Estate": "XLRE",
+      "Communication": "XLC"
+    }
+  },
+  "availability": { "eod_delay_minutes": 30 },
+  "universe": {
+    "exchanges": ["NYSE", "NASDAQ", "NYSE_AMERICAN"],
+    "min_price": 5,
+    "min_market_cap": 300000000,
+    "min_median_dollar_volume_20d": 5000000,
+    "min_history_sessions": 252,
+    "emerging_min_history_sessions": 60,
+    "emerging_min_market_cap": 100000000,
+    "stale_bar_sessions": 5
+  },
+  "screening": {
+    "top_n_per_slice": 30,
+    "sector_top_n": 3,
+    "excluded_sample": 10,
+    "batch_size": 20,
+    "ai_shortlist_max": 60,
+    "rvol_anomaly": 1.5,
+    "robust_z_anomaly": 3,
+    "min_weight_coverage": 0.7,
+    "weights": {
+      "momentum": 0.3,
+      "fundamental": 0.25,
+      "rs_trend": 0.15,
+      "volume": 0.1,
+      "valuation": 0.1,
+      "liquidity_risk": 0.1
+    }
+  },
+  "regime": { "breadth_supportive": 0.5 },
+  "strategies": {
+    "darvas": {
+      "lookback_high": 20,
+      "confirm_sessions": 3,
+      "min_duration": 6,
+      "max_duration": 40,
+      "max_depth": 0.2,
+      "breakout_buffer_atr": 0.1,
+      "stop_buffer_atr": 0.1,
+      "rvol_confirm": 1.5,
+      "max_extension_atr": 1.0
+    },
+    "vcp": { "swing_right_bars": 3, "depth_ratio_max": 0.8, "atr_ratio_max": 0.8, "vol_ratio_max": 0.8, "lookback": 90 },
+    "stage": { "sma_weeks": 30, "slope_weeks": 4, "flat_slope": 0.01 },
+    "pullback": { "atr_tolerance": 0.5, "max_depth_pct": 0.15 },
+    "canslim": { "eps_growth_min": 0.25, "revenue_growth_min": 0.2 },
+    "chandelier_k": 3,
+    "swing_right_bars": 3
+  },
+  "freshness": { "live_quote_max_age_s": 60 },
+  "risk": {
+    "account_equity": null,
+    "available_cash": null,
+    "risk_per_trade_pct": 0.005,
+    "portfolio_open_risk_cap_pct": 0.02,
+    "max_position_notional_pct": 0.15,
+    "sector_theme_cap_pct": 0.25,
+    "min_order_notional": 100,
+    "max_spread_bps": 50,
+    "slippage_bps": 10,
+    "gap_stress_pct": 0.1,
+    "fractional_shares": false,
+    "fees": { "per_share": 0.005, "min_per_order": 1, "max_pct_of_trade": 0.01 }
+  },
+  "backtest": {
+    "initial_cash": 100000,
+    "max_positions": 10,
+    "slippage_bps": 10,
+    "fee_per_share": 0.005,
+    "fee_min": 1,
+    "risk_per_trade_pct": 0.005
+  },
+  "report": { "max_rows_per_batch_file": 25, "token_budget_per_upload": 120000 }
+}

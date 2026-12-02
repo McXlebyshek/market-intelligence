@@ -1,0 +1,10 @@
+{
+  "_comment": "Live profile: real providers. Requires keys in .env (see .env.example). Use with --profile live.",
+  "mode": "live",
+  "providers": {
+    "market": "alpaca",
+    "fundamentals": "sec",
+    "macro": "fred",
+    "universe": "nasdaqtrader"
+  }
+}

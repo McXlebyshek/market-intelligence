@@ -1,0 +1,57 @@
+{
+  "name": "market-intelligence",
+  "version": "0.1.0",
+  "description": "Local market intelligence & investment research system (analytics only, no trading)",
+  "scripts": {
+    "doctor": "tsx src/cli/main.ts doctor",
+    "setup": "tsx src/cli/main.ts setup",
+    "data:sync": "tsx src/cli/main.ts data:sync",
+    "scan:market": "tsx src/cli/main.ts scan:market",
+    "research": "tsx src/cli/main.ts research",
+    "watchlist:add": "tsx src/cli/main.ts watchlist:add",
+    "watchlist:remove": "tsx src/cli/main.ts watchlist:remove",
+    "scan:entries": "tsx src/cli/main.ts scan:entries",
+    "position:plan": "tsx src/cli/main.ts position:plan",
+    "position:add": "tsx src/cli/main.ts position:add",
+    "review:portfolio": "tsx src/cli/main.ts review:portfolio",
+    "position:stop": "tsx src/cli/main.ts position:stop",
+    "position:close": "tsx src/cli/main.ts position:close",
+    "thesis:import": "tsx src/cli/main.ts thesis:import",
+    "backtest": "tsx src/cli/main.ts backtest",
+    "demo": "tsx scripts/demo.ts",
+    "mi": "tsx src/cli/main.ts",
+    "test": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "vitest run tests/e2e",
+    "test:all": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "type": "module",
+  "dependencies": {
+    "@duckdb/node-api": "^2.0.1-r.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "commander": "^15.1.0",
+    "decimal.js": "^10.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}

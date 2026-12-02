@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy to user/config.json and edit. Local only (gitignored). Values here are examples, not recommendations.",
+  "risk": {
+    "account_equity": null,
+    "available_cash": null,
+    "risk_per_trade_pct": 0.005,
+    "portfolio_open_risk_cap_pct": 0.02
+  }
+}

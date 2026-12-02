@@ -1,0 +1,8 @@
+{
+  "external_id": "paper-boxr-fix-0001",
+  "owner_confirmed": true,
+  "position_id": "demo-001",
+  "reverses": "paper-boxr-buy-0001",
+  "reason": "entered wrong price; record a corrected fill afterwards",
+  "effective_at": "2026-07-01T16:00:00Z"
+}

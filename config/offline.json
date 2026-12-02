@@ -1,0 +1,22 @@
+{
+  "_comment": "Offline demo profile: SYNTHETIC fixture data with fictional tickers. Never use for real decisions.",
+  "data_dir": "data/offline",
+  "reports_dir": "reports/offline",
+  "mode": "offline",
+  "benchmarks": {
+    "market": "XMKT",
+    "nasdaq": "XNDQ",
+    "small_cap": "XSML",
+    "equal_weight": "XEQW",
+    "sector_etfs": {
+      "Technology": "XTEC",
+      "Energy": "XENR",
+      "Financials": "XFIN",
+      "Health Care": "XHLT",
+      "Industrials": "XIND"
+    }
+  },
+  "universe": { "min_market_cap": 300000000, "min_median_dollar_volume_20d": 5000000 },
+  "screening": { "top_n_per_slice": 8, "batch_size": 10, "ai_shortlist_max": 30 },
+  "risk": { "account_equity": 50000, "available_cash": 50000 }
+}

@@ -1,0 +1,9 @@
+{
+  "external_id": "paper-boxr-stop-0001",
+  "owner_confirmed": true,
+  "position_id": "demo-001",
+  "stop_price": "154.50",
+  "status": "CONFIRMED",
+  "evidence": "paper: stop noted in my journal (real: checked the open order in the broker UI)",
+  "effective_at": "2026-07-01T15:00:00Z"
+}

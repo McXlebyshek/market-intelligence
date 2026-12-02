@@ -1,0 +1,10 @@
+{
+  "external_id": "paper-boxr-sell-0001",
+  "owner_confirmed": true,
+  "position_id": "demo-001",
+  "quantity": "15",
+  "price": "213.20",
+  "fees": "1.00",
+  "executed_at": "2026-11-30T20:00:00Z",
+  "reason": "fictional example"
+}

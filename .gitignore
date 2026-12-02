@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+data/
+reports/
+backups/
+.env
+.env.*
+!.env.example
+user/*
+!user/templates/
+!user/README.md
+*.log
+.DS_Store
+demo-output/

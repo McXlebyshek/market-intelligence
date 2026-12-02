@@ -1,0 +1,50 @@
+{
+  "external_id": "paper-boxr-buy-0001",
+  "owner_confirmed": true,
+  "mode": "paper",
+  "position_id": "demo-001",
+  "ticker": "BOXR",
+  "side": "BUY",
+  "quantity": "15",
+  "price": "168.10",
+  "fees": "1.00",
+  "executed_at": "2026-07-01T14:35:00Z",
+  "note": "paper fill at the price I would have received; fictional example",
+  "passport": {
+    "thesis": "Fictional: accelerating revenue and a confirmed Darvas breakout on volume.",
+    "strategy": "darvas",
+    "horizon": "3-12 months",
+    "sources": [
+      "run 20261130T...-research (fictional)"
+    ],
+    "catalysts": [
+      {
+        "event": "next quarterly report",
+        "date_or_condition": "ESTIMATED 2027-02",
+        "evidence": "events.csv"
+      }
+    ],
+    "scenarios": {
+      "bull": "growth continues, new boxes form",
+      "base": "range-bound",
+      "bear": "failed breakout, back into the box"
+    },
+    "counterarguments": [
+      "valuation already high vs peers",
+      "single-quarter acceleration"
+    ],
+    "invalidation": [
+      "close back inside the box below its bottom",
+      "revenue growth turns negative"
+    ],
+    "initial_stop_candidate": "154.50",
+    "max_risk_usd": "250",
+    "review_due": "2026-07-31",
+    "source_run_id": "example-run",
+    "original_metrics": {
+      "close_raw": 168.53,
+      "rs_126": 0.12,
+      "revenue_yoy": 0.21
+    }
+  }
+}

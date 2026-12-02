@@ -1,0 +1,46 @@
+[
+  {
+    "theme_id": "grid_equipment",
+    "name": "Grid equipment for data-center power demand (fictional example)",
+    "definition": "Demand for transformers/cooling driven by data-center capex.",
+    "value_chain": [
+      "data centers",
+      "utilities",
+      "transformers",
+      "cooling"
+    ],
+    "demand_drivers": [
+      "capex announcements (verify sources)"
+    ],
+    "risks": [
+      "capex cycle reversal",
+      "supply normalisation"
+    ],
+    "evidence": [
+      {
+        "url": "https://example.com/fictional-source",
+        "date": "2026-11-01"
+      }
+    ],
+    "status": "expanding",
+    "valid_from": "2026-11-01",
+    "links": [
+      {
+        "ticker": "GRDX",
+        "exposure_order": 2,
+        "exposure_type": "segment revenue (fictional)",
+        "evidence": "fictional example evidence",
+        "evidence_date": "2026-11-01",
+        "confidence": "LOW"
+      },
+      {
+        "ticker": "COOL",
+        "exposure_order": 3,
+        "exposure_type": "products (fictional)",
+        "evidence": "fictional example evidence",
+        "evidence_date": "2026-11-01",
+        "confidence": "LOW"
+      }
+    ]
+  }
+]
